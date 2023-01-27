@@ -1,0 +1,30 @@
+[
+  {
+    "name": "RSS Pulse",
+    "board": "web2",
+    "status": "live",
+    "hint": "Scrapes the top three research feeds nightly",
+    "last_touched": "2023-01-20T22:12:00Z"
+  },
+  {
+    "name": "Wallet Watch",
+    "board": "web3",
+    "status": "sleeping",
+    "hint": "Tracks gas spikes for the Polygon stash",
+    "last_touched": "2023-01-18T19:58:00Z"
+  },
+  {
+    "name": "Bash Scheduler",
+    "board": "web2",
+    "status": "idle",
+    "hint": "plans to run two helper scripts for CI notes",
+    "last_touched": "2022-12-31T12:00:00Z"
+  },
+  {
+    "name": "Swap Memo",
+    "board": "web3",
+    "status": "live",
+    "hint": "Notes a possible swap path before next weekly trade call",
+    "last_touched": "2023-01-23T04:07:00Z"
+  }
+]
