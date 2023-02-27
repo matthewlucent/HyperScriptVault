@@ -33,3 +33,13 @@ _NightShift Beacon_ is my solo utilities dashboard that keeps one foot in web2 o
 
 ## Notes
 All work in this repo is offline-friendly. I document as I go and push little bites to mimic a real personal project timeline.
+
+## Getting Started
+1. Clone the repo and install any minimal dependencies (just Python standard library for now).
+2. Open `docs/notes.md` to catch up on my latest ideas before touching the scripts.
+3. Run `python -m src.beacon summary` to see the quick flashlight overview, then lean on `summary` or `list` modes as needed.
+
+## Running the Scripts
+- `python scripts/signal_report.py` rewrites `assets/signal-summary.md` for manual consumption.
+- `python scripts/nightly_entry.py` appends a short note to the nightly notebook when I want to capture a stray thought.
+- Later I plan to add a helper that syncs the CLI output to the mock UI in `assets/dashboard-brief.html`.
